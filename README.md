@@ -47,3 +47,7 @@ https://simple-minds-studios.github.io/spineflow-tiny-showcase/
 ## Current build and dependency audit
 
 The active static gallery uses no third-party npm packages. Unused legacy dependency declarations and their lockfile were removed from the active build; original files remain in Git history. See [legacy build provenance](docs/LEGACY_BUILD.md). Run `npm test` and `npm run build` with Node 22 or newer.
+
+## Studio website
+
+[Simple Minds Studios](https://simplemindsstudios.com/)
